@@ -172,3 +172,7 @@ cython_debug/
 chatbot/pyvenv.cfg
 chroma_db/chroma.sqlite3
 chroma_db/chroma.sqlite3
+
+# ESS Assistant
+.index/
+.cache/

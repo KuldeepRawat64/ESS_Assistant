@@ -1,0 +1,10 @@
+.git
+.venv
+venv
+.index
+.cache
+__pycache__
+*.pyc
+legacy
+eval/results
+.env
